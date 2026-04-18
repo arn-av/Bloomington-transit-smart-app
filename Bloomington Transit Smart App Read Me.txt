@@ -1,0 +1,126 @@
+Bloomington Transit Smart App 🚍
+
+Overview
+This is an Android app built to make using Bloomington Transit easier.
+
+It shows where buses are in real time, lets you check schedules, and most importantly, tells you if you actually have time to catch your bus based on how long it will take you to walk.
+
+---
+
+Why this app
+Most transit apps show schedules, but they do not answer the real question:
+
+Should I leave now, or am I going to miss it?
+
+This app focuses on helping users make that decision.
+
+---
+
+Features
+
+Map
+
+* Live buses shown on a map
+* Route overlays for context
+* Updates automatically using real or demo data
+
+Schedule
+
+* View upcoming arrivals
+* Filter by route or stop
+* Combines scheduled and real-time data
+
+Smart Assist (main feature)
+
+* Select a stop
+* Adjust walking time
+* Instantly see:
+  Leave Now
+  You'll Miss It
+
+The result updates live as the slider changes.
+
+Demo Mode
+
+* Works without internet
+* Uses mock transit data
+* Displays a banner indicating demo mode
+
+---
+
+Tech Stack
+
+Kotlin
+MVVM architecture
+Jetpack Compose
+Google Maps SDK
+Retrofit and OkHttp
+Coroutines and StateFlow
+GTFS static and realtime data
+
+---
+
+How to run
+
+1. Open the project in Android Studio
+2. Add your Google Maps API key to local.properties:
+
+MAPS_API_KEY=YOUR_API_KEY_HERE
+
+3. Sync Gradle
+4. Run the demoDebug build
+
+---
+
+Demo Mode
+
+The app includes a built-in demo mode to ensure it always works.
+
+It provides:
+
+* Simulated buses
+* Stable ETAs
+* A reliable demo experience
+
+---
+
+Project Structure
+
+data → models and repository
+domain → business logic (Smart Assist, ETA)
+ui → screens
+viewmodel → state handling
+
+---
+
+Known limitations
+
+* Route lines are approximate (based on GTFS data)
+* Routes are not snapped exactly to roads
+* Real-time accuracy depends on data availability
+
+---
+
+Future improvements
+
+* More accurate route rendering
+* Notifications when a bus is approaching
+* Automatic user location detection
+* UI polish and dark mode
+
+---
+
+How to demo
+
+1. Open the app
+2. Go to Map and show buses
+3. Go to Schedule and show arrivals
+4. Go to Smart Assist
+
+   * select a stop
+   * adjust walking time
+   * show how the result changes
+
+---
+
+Built for Hackathon 2026
